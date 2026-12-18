@@ -1,0 +1,6 @@
+path: C:\Users\user\Desktop\FaceAttendance_20261127\data\food_train
+train: images/train
+val: images/val
+names:
+  0: basket
+  1: food_container

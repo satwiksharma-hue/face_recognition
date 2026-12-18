@@ -1,0 +1,12 @@
+# Exact versions tested on the dev laptop (Python 3.12).
+# opencv pinned: newer builds are blocked by the laptop's Application Control policy.
+opencv-contrib-python==5.0.0.93
+onnxruntime==1.32.0
+numpy==2.5.5
+python-dotenv==1.2.4
+requests==2.34.2
+urllib3==2.8.0
+
+# Models (not pip): InsightFace buffalo_l -> models/buffalo_l/{det_10g.onnx, w600k_r50.onnx}
+# https://github.com/deepinsight/insightface/releases/download/v0.7/buffalo_l.zip
+# The `insightface` pip package is NOT used: its onnx/ml_dtypes dependency is blocked by policy.
